@@ -8,7 +8,7 @@
     "export:ko": "slidev export slidev-ko.md --with-clicks --output slidev-ko-with-subtitles.pdf"
   },
   "dependencies": {
-    "@slidev/cli": "^51",
+    "@slidev/cli": "^52",
     "@slidev/theme-default": "latest",
     "slidev-addon-subtitle": "workspace:*"
   },
