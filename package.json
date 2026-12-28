@@ -49,5 +49,11 @@
     "typescript": "^5",
     "vitest": "^3"
   },
+  "resolutions": {
+    "htmlparser2/domutils": "^4.0.2",
+    "monaco-editor/dompurify": "^3.4.0",
+    "node-gyp/tar": "^8.0.0",
+    "unhead/parse5": "^8.1.1"
+  },
   "packageManager": "yarn@4.12.0"
 }
